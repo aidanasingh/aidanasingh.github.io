@@ -17,6 +17,14 @@ nav_order: 4
   {% endfor %}
 </div>
 
+<div class="mt-4">
+  <p class="mb-2"><a href="https://github.com/aidan-stlabs">aidan-stlabs</a>, my work account at Standard Template Labs. Most of that work is in private repositories, so it shows here as contributions only.</p>
+  <a href="https://github.com/aidan-stlabs">
+    <img class="repo-img-light" style="max-width: 100%;" alt="aidan-stlabs contribution graph" src="https://ghchart.rshah.org/b509ac/aidan-stlabs">
+    <img class="repo-img-dark" style="max-width: 100%; filter: invert(1) hue-rotate(180deg);" alt="aidan-stlabs contribution graph" src="https://ghchart.rshah.org/45b7d9/aidan-stlabs">
+  </a>
+</div>
+
 ---
 
 {% if site.repo_trophies.enabled %}
