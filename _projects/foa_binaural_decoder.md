@@ -2,6 +2,7 @@
 layout: page
 title: Binaural Ambisonic Decoding
 description: Made with python
+year: 2022
 img: assets/img/foa_cover.png
 importance: 2
 category: software

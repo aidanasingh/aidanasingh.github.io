@@ -2,6 +2,7 @@
 layout: page
 title: Spotify Genre Prediction
 description: Made with python, sklearn
+year: 2023
 img: assets/img/genre_cover.png
 importance: 1
 category: software

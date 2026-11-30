@@ -2,6 +2,7 @@
 layout: page
 title: Digital Audio Sampler
 description: Made with Arduino, Logic X, C++
+year: 2020
 img: assets/img/sampler_image.png
 importance: 1
 category: audio
