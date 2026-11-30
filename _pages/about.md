@@ -14,11 +14,9 @@ news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
-Hi, I'm Aidan, a software engineer working on AI agents and the infrastructure behind them. I'm a proponent of test-driven development, and most of my work starts with evals, load tests, or metrics.
+Hi, I'm Aidan, a software engineer working on AI agent harnesses and infrastructure. I'm a proponent of test-driven development, and most of my work starts with evals, load tests, or metrics.
 
-I'm a founding engineer at Standard Template Labs, which builds AI agents for IT service management. I moved our agent execution onto durable, autoscaling infrastructure (Temporal, Kubernetes). Before that, I was at AWS on Amazon Bedrock, working on Claude inference with Anthropic: data export infrastructure, the launch of Claude's Responsible Scaling Policy on Bedrock, and an internal data lake that passed a petabyte in six months.
-
-I also care about how engineering teams run. At STL I set up on-call, metrics, and evals practices across 30 engineers, run our agents team's planning process, and have hired and mentored engineers who now own major features. Earlier, on the team that launched AWS's internal Bedrock data lake, I proceduralized our on-call and operations meetings.
+I'm a founding engineer at Standard Template Labs, which builds AI agents for service management. I moved our agent execution onto durable, autoscaling infrastructure (Temporal, Kubernetes). Before that, I was at AWS on Amazon Bedrock, working on Claude inference with Anthropic: data export infrastructure, the launch of Claude's Responsible Scaling Policy on Bedrock, and an internal data lake that passed a petabyte in six months. I also care deeply about how engineering teams work together, and have organized operations, planning, and process at both companies.
 
 My background is in audio. I studied computer science and music technology at NYU and researched spatial audio for machine learning at the [Music and Audio Research Lab](https://steinhardt.nyu.edu/marl). Later I built data pipelines at [Universal Music Group](https://www.universalmusic.com), an AI tool for music supervisors at Cornell Tech's [startup studio](https://tech.cornell.edu/studio/curriculum/), and generative audio datasets at an early-stage startup.
 
