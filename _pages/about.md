@@ -21,9 +21,3 @@ I'm a founding engineer at Standard Template Labs, which builds AI agents for se
 My background is in audio. I studied computer science and music technology at NYU and researched spatial audio for machine learning at the [Music and Audio Research Lab](https://steinhardt.nyu.edu/marl). Later I built data pipelines at [Universal Music Group](https://www.universalmusic.com), an AI tool for music supervisors at Cornell Tech's [startup studio](https://tech.cornell.edu/studio/curriculum/), and generative audio datasets at an early-stage startup.
 
 Outside of work, I'm passionate about all things music, including performance, production, and listening. I recently got into pickleball, and I'm looking for pickup games in NYC 🙂
-
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
