@@ -14,13 +14,15 @@ news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
-Hi, I’m Aidan — a software engineer with a focus on deep learning applications for language and audio.
+Hi, I'm Aidan, a software engineer working on AI agents and the infrastructure behind them. I'm a proponent of test-driven development, and most of my work starts with evals, load tests, or metrics.
 
-I'm currently a Software Development Engineer at AWS Bedrock, a micro service for providing generative AI inference.
-I've contributed to many parts of the service including the LLM evaluations tools for comparing different
-foundation models, systems to classify safe AI use, and growing an internal data lake to over a petabyte in 6 months. My recent contributions have specifically supported Anthropic Claude inference, notably used for Claude Code and Chat. 
+I'm a founding engineer at Standard Template Labs, which builds AI agents for IT service management. I moved our agent execution onto durable, autoscaling infrastructure (Temporal, Kubernetes). Before that, I was at AWS on Amazon Bedrock, working on Claude inference with Anthropic: data export infrastructure, the launch of Claude's Responsible Scaling Policy on Bedrock, and an internal data lake that passed a petabyte in six months.
 
-My earlier experience spans software in the music and audio industries leveraging digital signal processing, data engineering, and machine learning. As an undergraduate researcher at NYU's [Music and Audio Research Lab](https://steinhardt.nyu.edu/marl), I leveraged algorithms to aggregate spatial audio data for machine learning. At [Universal Music Group](https://www.universalmusic.com), I programmed a production data pipeline for ingesting streaming data from Meta, and analyzed Google Cloud Platform storage proposing cost-saving restructuring that was later implemented. At Cornell Tech's [startup studio](https://tech.cornell.edu/studio/curriculum/), I created an AI powered tool to help music supervisors find the best songs for sync licensing opportunities in. At TulipAI, I supervised the creation of a cultural audio dataset and literature review for fine tuning Meta's audiocraft models.
+I also care about how engineering teams run. At STL I set up on-call, metrics, and evals practices across 30 engineers, run our agents team's planning process, and have hired and mentored engineers who now own major features. Earlier, on the team that launched AWS's internal Bedrock data lake, I proceduralized our on-call and operations meetings.
+
+My background is in audio. I studied computer science and music technology at NYU and researched spatial audio for machine learning at the [Music and Audio Research Lab](https://steinhardt.nyu.edu/marl). Later I built data pipelines at [Universal Music Group](https://www.universalmusic.com), an AI tool for music supervisors at Cornell Tech's [startup studio](https://tech.cornell.edu/studio/curriculum/), and generative audio datasets at an early-stage startup.
+
+Outside of work, I'm passionate about all things music, including performance, production, and listening. I recently got into pickleball, and I'm looking for pickup games in NYC 🙂
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
