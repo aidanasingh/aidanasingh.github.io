@@ -1,5 +1,11 @@
 github_users:
   - aidanasingh
+  - aidan-stlabs
+
+# One line above each account's contribution graph on /repositories/
+github_user_notes:
+  aidanasingh: My personal account, for side projects and open source.
+  aidan-stlabs: My work account at Standard Template Labs. Most of that work is in private repositories, so it shows as contributions only.
 
 repo_description_lines_max: 2
 

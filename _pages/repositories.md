@@ -11,19 +11,15 @@ nav_order: 4
 
 ## GitHub users
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-
-<div class="mt-4">
-  <p class="mb-2"><a href="https://github.com/aidan-stlabs">aidan-stlabs</a>, my work account at Standard Template Labs. Most of that work is in private repositories, so it shows here as contributions only.</p>
-  <a href="https://github.com/aidan-stlabs">
-    <img class="repo-img-light" style="max-width: 100%;" alt="aidan-stlabs contribution graph" src="https://ghchart.rshah.org/b509ac/aidan-stlabs">
-    <img class="repo-img-dark" style="max-width: 100%; filter: invert(1) hue-rotate(180deg);" alt="aidan-stlabs contribution graph" src="https://ghchart.rshah.org/45b7d9/aidan-stlabs">
+{% for user in site.data.repositories.github_users %}
+<div class="mb-4">
+  <p class="mb-2"><a href="https://github.com/{{ user }}">{{ user }}</a>: {{ site.data.repositories.github_user_notes[user] }}</p>
+  <a href="https://github.com/{{ user }}">
+    <img class="repo-img-light" style="max-width: 100%;" alt="{{ user }} contribution graph" src="https://ghchart.rshah.org/b509ac/{{ user }}">
+    <img class="repo-img-dark" style="max-width: 100%; filter: invert(1) hue-rotate(180deg);" alt="{{ user }} contribution graph" src="https://ghchart.rshah.org/45b7d9/{{ user }}">
   </a>
 </div>
+{% endfor %}
 
 ---
 
