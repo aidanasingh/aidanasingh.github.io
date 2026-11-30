@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Repositories for github user aidanasingh
+description: My GitHub accounts and repositories I work on
 nav: true
 nav_order: 4
 ---
