@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: My GitHub accounts and repositories I work on
+description: My GitHub and repositories I work on
 nav: true
 nav_order: 4
 ---
