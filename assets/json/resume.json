@@ -30,17 +30,25 @@
   ],
   "work": [
     {
-      "name": "Amazon Web Services",
-      "position": "Software Development Engineer - AI",
-      "url": "https://aws.amazon.com/bedrock/",
-      "startDate": "2024-12",
+      "name": "Standard Template Labs",
+      "position": "Founding Software Engineer",
+      "url": "",
+      "startDate": "2026-03",
       "endDate": "Current",
       "highlights": []
     },
     {
-      "name": "TulipAI",
+      "name": "Amazon Web Services",
+      "position": "Software Development Engineer - AI",
+      "url": "https://aws.amazon.com/bedrock/",
+      "startDate": "2024-12",
+      "endDate": "2026-02",
+      "highlights": []
+    },
+    {
+      "name": "Stealth Startup",
       "position": "AI Audio Scientist",
-      "url": "https://example.com",
+      "url": "",
       "startDate": "2024-01",
       "endDate": "2024-05",
       "highlights": []
