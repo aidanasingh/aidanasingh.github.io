@@ -9,7 +9,7 @@ category: software
 github: https://github.com/aidanasingh/MiniTorch
 ---
 
-[MiniTorch](https://github.com/aidanasingh/MiniTorch) is a deep learning library built from scratch.
+[MiniTorch](https://minitorch.github.io/) is a teaching library that re-implements PyTorch's core abstractions from scratch. The template was created by [Sasha Rush](https://rush-nlp.com/) for his course at Cornell Tech; [my implementation](https://github.com/aidanasingh/MiniTorch) fills in the library and its hardware optimizations.
 
 - Implemented all PyTorch functional abstractions in pure Python: tensors, autodiff, backpropagation, broadcasting.
 - Optimized GPU code with just-in-time compilation, CUDA kernels and custom matrix algorithms.
