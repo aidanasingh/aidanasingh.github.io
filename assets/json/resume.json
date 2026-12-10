@@ -14,8 +14,7 @@
       "area": "Electrical and Computer Engineering",
       "studyType": "Masters",
       "startDate": "2023-09",
-      "endDate": "2024-05",
-      "courses": ["ML Engineering", "ML Hardware", "Natural Language Processing", "Digital Signal Processing", "Virtual Reality", "Robot Perception"]
+      "endDate": "2024-05"
     },
     {
       "institution": "New York University",
@@ -24,8 +23,7 @@
       "area": "Computer Science, Music Technology double major",
       "studyType": "Bachelors",
       "startDate": "2019-09",
-      "endDate": "2023-05",
-      "courses": ["Machine Learning", "Linear Algebra", "Data Structures", "Algorithms", "Computer Systems Organization", "Data Management and Analysis", "Operating Systems", "3D Audio", "Audio Streaming Technology", "Digital Signal Processing", "Calculus 1, 2"]
+      "endDate": "2023-05"
     }
   ],
   "work": [
