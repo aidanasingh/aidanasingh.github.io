@@ -33,7 +33,8 @@
       "url": "",
       "startDate": "2026-03",
       "endDate": "Current",
-      "highlights": []
+      "highlights": [],
+      "summary": "Founding team member at a seed-stage startup building agentic service management, grown from pre-product to 3 enterprise customer contracts."
     },
     {
       "name": "Amazon Web Services",
@@ -41,7 +42,8 @@
       "url": "https://aws.amazon.com/bedrock/",
       "startDate": "2024-12",
       "endDate": "2026-02",
-      "highlights": []
+      "highlights": [],
+      "summary": "Built generative AI inference and service infrastructure at AWS Bedrock for the Anthropic hosting org and the evaluations team."
     },
     {
       "name": "Stealth Startup",
@@ -49,7 +51,8 @@
       "url": "",
       "startDate": "2024-01",
       "endDate": "2024-05",
-      "highlights": []
+      "highlights": [],
+      "summary": "Led fine-tuning research on Meta AudioCraft, designing a parameter-efficient fine-tuning and evaluation plan."
     },
     {
       "name": "Universal Music Group",
@@ -57,7 +60,8 @@
       "url": "https://www.universalmusic.com",
       "startDate": "2022-06",
       "endDate": "2022-08",
-      "highlights": []
+      "highlights": [],
+      "summary": "Found $100k/yr in potential savings in a 10 PB BigQuery lake and built an incremental SFTP-to-BigQuery ETL pipeline."
     },
     {
       "name": "NYU Music and Audio Research Lab",
@@ -65,14 +69,16 @@
       "url": "https://steinhardt.nyu.edu/marl",
       "startDate": "2021-11",
       "endDate": "2022-05",
-      "highlights": []
+      "highlights": [],
+      "summary": "Ported the C/C++ Array2SH ambisonic encoder to Python with unit tests for the open-source micarraylib."
     },
     {
       "name": "Alan Silverman",
       "position": "Audio Engineer",
       "startDate": "2021-05",
       "endDate": "2021-07",
-      "highlights": []   
+      "highlights": [],
+      "summary": "Music editor credit on Grammy-winning folk artist Judy Collins' album Spellbound, editing piano stems in 8 songs for pitch and timing."
     },
     {
       "name": "Old Mill Road Recording",
@@ -80,7 +86,8 @@
       "url": "https://www.oldmillroadrecording.com",
       "startDate": "2020-08",
       "endDate": "2021-02",
-      "highlights": []
+      "highlights": [],
+      "summary": "Assisted Grammy-winning engineer Ben Arrindell in recording and mixing sessions, with a credit on Lillias White's debut album Get Yourself Some Happy."
     }
   ],
   "certificates": [
@@ -101,7 +108,6 @@
       "name": "CPR & AED",
       "date": "2018",
       "issuer": "American Red Cross",
-
       "icon": "fa-solid fa-location-dot"
     }
   ],
