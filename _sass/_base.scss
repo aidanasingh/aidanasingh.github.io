@@ -654,6 +654,14 @@ footer.sticky-bottom {
   }
 }
 
+// Date on project cards and at the top of each project page
+.project-date {
+  color: var(--global-text-color);
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
 // Publications
 
 .publications {
